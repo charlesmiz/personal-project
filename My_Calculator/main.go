@@ -41,7 +41,7 @@ func main() {
 		if err1 != nil {
 			fmt.Println("Invalid input!,please enter a number")
 			fmt.Scanln()
-			return
+			continue
 		}
 
 		switch choice {
